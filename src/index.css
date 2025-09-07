@@ -1,1 +1,6 @@
-@import "tailwindcss"
+@import "tailwindcss";
+
+/* Custom input styles */
+.input-default {
+    @apply w-full p-3 outline-none border border-gray-100;
+}
